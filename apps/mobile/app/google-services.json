@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "858967413956",
+    "project_id": "abbascolab-gpu",
+    "storage_bucket": "abbascolab-gpu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858967413956:android:d399e02f213a53c134e591",
+        "android_client_info": {
+          "package_name": "site.yaamoeen.abbascolabgpu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "858967413956-8j9fi64p9kv6qa4rlh4qiebl2n2j0s0h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "site.yaamoeen.abbascolabgpu",
+            "certificate_hash": "2b3c6ad41054e2c65d9f852fcd90f27e32982248"
+          }
+        },
+        {
+          "client_id": "858967413956-j68dhjr10u08ltv81ktb571d1ue4f1d0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCCO5WcUmW23kUIaGgSBqzJL0BVo5BvLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "858967413956-j68dhjr10u08ltv81ktb571d1ue4f1d0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

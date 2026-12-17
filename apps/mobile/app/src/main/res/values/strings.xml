@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عباس Colab GPU</string>
+    <string name="dashboard">لوحة التحكم</string>
+    <string name="tts_studio">توليد الصوت (TTS)</string>
+    <string name="voice_conversion">تغيير الصوت</string>
+    <string name="voice_training">تدريب نموذج</string>
+    <string name="drive_models">النماذج والملفات</string>
+    <string name="settings">الإعدادات</string>
+</resources>
